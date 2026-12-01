@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>11.27 复盘</title>
+<title>12.01 复盘</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -18,17 +18,17 @@ body{
 .top-row .date-tag{font-size:11px;color:#889;background:rgba(255,255,255,.06);padding:2px 10px;border-radius:10px}
 
 .hero{
-  background:linear-gradient(160deg,#2a1420 0%,#241820 55%,#1a1a2a 100%);
+  background:linear-gradient(160deg,#12211a 0%,#1a2418 55%,#1a1a2a 100%);
   border-radius:14px;padding:18px 14px 14px;
-  border:1px solid rgba(239,68,68,.28);text-align:center;
+  border:1px solid rgba(34,197,94,.28);text-align:center;
 }
 .hero .env{
   font-size:44px;font-weight:900;letter-spacing:6px;
-  background:linear-gradient(180deg,#fca5a5,#ef4444 60%,#b91c1c);
+  background:linear-gradient(180deg,#86efac,#22c55e 60%,#15803d);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
-.hero .desc{font-size:12px;color:#c09090;margin-top:2px}
-.hero .ratio{font-size:13px;color:#d0a0a0;margin-top:4px}
+.hero .desc{font-size:12px;color:#90c090;margin-top:2px}
+.hero .ratio{font-size:13px;color:#a0d0a0;margin-top:4px}
 .hero .tag{display:inline-block;margin-top:7px;font-size:10.5px;font-weight:800;color:#fbbf24;
   background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.25);padding:2px 9px;border-radius:8px}
 
@@ -70,6 +70,7 @@ body{
 .pill{font-size:11px;padding:2px 7px;border-radius:5px;background:rgba(255,255,255,.07);color:#c8d4e6;font-weight:600}
 .pill.r{background:rgba(239,68,68,.16);color:#fca5a5}
 .pill.y{background:rgba(249,115,22,.14);color:#fdba74}
+.pill.g{background:rgba(34,197,94,.16);color:#86efac}
 
 .obs{display:flex;gap:6px;margin-top:6px;align-items:flex-start}
 .obs .no{width:18px;height:18px;border-radius:50%;background:rgba(59,130,246,.15);color:#60a5fa;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
@@ -94,49 +95,43 @@ body{
   <!-- ═══ 第一屏 ═══ -->
   <div class="top-row">
     <span class="brand">A 股 复 盘</span>
-    <span class="date-tag">2026.11.27 周五</span>
+    <span class="date-tag">2026.12.01 周二</span>
   </div>
 
   <div class="hero">
-    <div class="env">普 涨</div>
-    <div class="desc">涨跌比 29.73 · 涨 5382 跌 181</div>
-    <div class="ratio">成交 2.02 万亿 放量 52.1%</div>
-    <div class="tag">极值型普涨 · 年内最大单日成交增幅</div>
+    <div class="env">退 潮</div>
+    <div class="desc">涨跌比 0.39 · 涨 1533 跌 3904</div>
+    <div class="ratio">成交 1.92 万亿 缩量 18.3%</div>
+    <div class="tag">政策脉冲"夏"未能持续 · 涨停腰斩至 72</div>
   </div>
 
   <div class="idx-row">
-    <div class="idx"><div class="n">上证</div><div class="v c-r">+3.73%</div><div class="c">3606.49</div></div>
-    <div class="idx"><div class="n">深成</div><div class="v c-r">+7.24%</div><div class="c">收复双关口</div></div>
-    <div class="idx"><div class="n">创业板</div><div class="v c-r">+11.61%</div><div class="c">历史第三</div></div>
-  </div>
-
-  <div class="idx-row">
-    <div class="idx"><div class="n">科创50</div><div class="v c-r">+15.07%</div><div class="c">历史第三</div></div>
-    <div class="idx"><div class="n">北证50</div><div class="v c-r">+13.20%</div><div class="c">小盘弹性</div></div>
-    <div class="idx"><div class="n">中证1000</div><div class="v c-r">+8.15%</div><div class="c">中盘跟涨</div></div>
+    <div class="idx"><div class="n">上证</div><div class="v c-g">−0.58%</div><div class="c">3653.22</div></div>
+    <div class="idx"><div class="n">深成</div><div class="v c-g">−1.37%</div><div class="c">11001.46</div></div>
+    <div class="idx"><div class="n">创业板</div><div class="v c-g">−2.88%</div><div class="c">2469.09</div></div>
   </div>
 
   <div class="grid6">
-    <div class="cell"><div class="bv c-y">29.73</div><div class="bl">涨跌比</div><div class="be c-y">年内最高</div></div>
-    <div class="cell"><div class="bv c-r">439</div><div class="bl">涨停</div><div class="be c-g">跌停 1</div></div>
-    <div class="cell"><div class="bv">2.02</div><div class="bl">万亿</div><div class="be c-r">放量 52.1%</div></div>
-    <div class="cell"><div class="bv">9.2%</div><div class="bl">炸板率</div><div class="be c-r">极低</div></div>
-    <div class="cell"><div class="bv c-g">10</div><div class="bl">一年新高</div><div class="be c-g">仅 0.179%</div></div>
-    <div class="cell"><div class="bv c-y">6.95%</div><div class="bl">连板占比</div><div class="be">29 / 439</div></div>
+    <div class="cell"><div class="bv c-g">0.39</div><div class="bl">涨跌比</div><div class="be c-g">退潮</div></div>
+    <div class="cell"><div class="bv c-r">72</div><div class="bl">涨停</div><div class="be c-g">跌停 18</div></div>
+    <div class="cell"><div class="bv">1.92</div><div class="bl">万亿</div><div class="be c-g">缩量 18.3%</div></div>
+    <div class="cell"><div class="bv c-y">36.9%</div><div class="bl">炸板率</div><div class="be c-y">偏高</div></div>
+    <div class="cell"><div class="bv c-g">10.3%</div><div class="bl">总晋级率</div><div class="be c-g">15/146</div></div>
+    <div class="cell"><div class="bv c-y">19</div><div class="bl">一年新高</div><div class="be c-g">仅 0.34%</div></div>
   </div>
 
   <div class="margin-strip">
-    <div class="mg"><div class="mv">21055.62 亿</div><div class="ml">融资余额 · 截至 11-26</div></div>
-    <div class="mg"><div class="mv">241.2%</div><div class="ml">担保比例 · 安全</div></div>
-    <div class="mg"><div class="mv">−158.08 亿</div><div class="ml">净偿还 · 连续 2 日</div></div>
+    <div class="mg"><div class="mv">21720.64 亿</div><div class="ml">融资余额 · 截至 11-30</div></div>
+    <div class="mg"><div class="mv">262.3%</div><div class="ml">担保比例 · 安全</div></div>
+    <div class="mg"><div class="mv">+578.3 亿</div><div class="ml">净买入 · 显著加杠杆</div></div>
   </div>
 
   <div class="sec sec-gry">
     <div class="sh"><span class="si">🔍</span><span class="st">最反常的一组数</span></div>
     <div class="sb">
-      439 家涨停、5382 家上涨，但<span style="color:#86efac;font-weight:700">一年新高只有 10 家（0.179%）</span>、历史新高仅 9 家<br>
-      科创50 自 11-12 至 11-26 最大回撤 <span style="color:#86efac;font-weight:700">25.26%</span>，筹码已充分出清<br>
-      → 这是<span style="color:#fbbf24;font-weight:700">超跌反弹（空头回补 + 政策脉冲）</span>，不是趋势突破
+      涨停从 11-30 的 <span style="color:#fca5a5;font-weight:700">235 家骤降至 72 家</span>（环比 −69%），跌停 18 家为近期高位<br>
+      但稀土午后 <span style="color:#fbbf24;font-weight:700">14 分钟突袭封板</span>（13:54-14:08），与创业板指 −2.55% 形成强背离<br>
+      → <span style="color:#86efac;font-weight:700">高位科技退潮 + 高低切</span>，稀土是政策+海外研报共振的逆势脉冲
     </div>
   </div>
 
@@ -144,77 +139,44 @@ body{
   <div class="screen-break"></div>
 
   <div class="sec sec-red">
-    <div class="sh"><span class="si">🔴</span><span class="st">主线 · 半导体全产业链</span></div>
+    <div class="sh"><span class="si">🔴</span><span class="st">主线 · 稀土 / 永磁 / 小金属</span></div>
     <div class="sb">
-      <span style="color:#fca5a5;font-weight:700">64 家涨停集群</span>（设备/封测/材料/存储全链）<br>
-      催化：<span style="color:#fca5a5">国常会稳市部署（S 级）<br>＋ 荷兰阻美 MATCH 法案（A 级，短中期）</span><br>
-      龙头 北方华创 封单 <span style="color:#fca5a5;font-weight:700">4.35 亿 / 换手仅 1.6%</span>（机构锁仓）<br>
-      <span style="color:#fca5a5;font-weight:700">真立木 6/6 · 机构龙 · 健康度优</span>
+      <span style="color:#fca5a5;font-weight:700">7 家涨停集群</span>（资源端 4 + 磁材端 3）<br>
+      催化：<span style="color:#fca5a5">工信部稀土细则（S 级，12-01）<br>＋ 高盛上调缺口 2400→6900 吨（11-29）</span><br>
+      龙头 北方稀土 封单 <span style="color:#fca5a5;font-weight:700">3.76 亿 / 换手仅 3.1%</span>（资源端锁仓）<br>
+      <span style="color:#fca5a5;font-weight:700">疑似立木 6/6 · 机构龙 · 全首板待验证</span>
     </div>
     <div class="pills">
-      <span class="pill r">北方华创·13:01封</span><span class="pill r">中科飞测·20cm</span>
-      <span class="pill">长电科技</span><span class="pill">通富微电</span>
-      <span class="pill">兆易创新·尾盘板</span><span class="pill">雅克科技</span>
-      <span class="pill">有研新材</span><span class="pill">长川科技</span>
-    </div>
-  </div>
-
-  <div class="sec sec-red">
-    <div class="sh"><span class="si">🔴</span><span class="st">主线 · AI算力 / CPO</span></div>
-    <div class="sb">
-      <span style="color:#fca5a5;font-weight:700">21 家涨停</span>（光模块 + CPO + 算力租赁）<br>
-      催化：<span style="color:#fca5a5">AOI 超大规模长协<br>＋ LightCounting 上调数通市场至 880 亿美元</span><br>
-      龙头 中际旭创 成交 <span style="color:#fca5a5;font-weight:700">333.97 亿（两市第一）</span><br>
-      <span style="color:#fca5a5;font-weight:700">真立木 6/6 · 唯一业绩+情绪双备方向</span>
-    </div>
-    <div class="pills">
-      <span class="pill r">中际旭创</span><span class="pill r">新易盛·14:46尾盘板</span>
-      <span class="pill">天孚通信</span><span class="pill">太辰光</span>
-      <span class="pill">光迅科技</span><span class="pill">华胜天成</span>
-      <span class="pill">拓维信息</span>
-    </div>
-  </div>
-
-  <div class="sec sec-red">
-    <div class="sh"><span class="si">🔴</span><span class="st">主线 · PCB / 覆铜板</span></div>
-    <div class="sb">
-      <span style="color:#fca5a5;font-weight:700">21 家涨停</span>（AI 服务器 PCB 价值量提升）<br>
-      龙头 东山精密 封单 <span style="color:#fca5a5;font-weight:700">6.01 亿（全场第一）</span><br>
-      华正新材 13:00 封板，与北方华创同步 → 政策直接响应<br>
-      <span style="color:#fca5a5;font-weight:700">真立木 6/6 · 机构龙</span>
-    </div>
-    <div class="pills">
-      <span class="pill r">东山精密</span><span class="pill r">华正新材·13:00封</span>
-      <span class="pill">沪电股份</span><span class="pill">生益科技</span>
-      <span class="pill">鹏鼎控股</span><span class="pill">崇达技术</span>
+      <span class="pill r">北方稀土·13:58封</span><span class="pill r">中国稀土·13:54直线板</span>
+      <span class="pill">盛和资源</span><span class="pill">中稀有色</span>
+      <span class="pill r">中科磁业·20cm</span><span class="pill r">九菱科技·30cm</span>
+      <span class="pill">宁波韵升</span>
     </div>
   </div>
 
   <div class="sec sec-yel">
-    <div class="sh"><span class="si">🟡</span><span class="st">次线 · 华为昇腾 / 信创</span></div>
+    <div class="sh"><span class="si">🟡</span><span class="st">次线 · 房地产 / 白酒（高低切）</span></div>
     <div class="sb">
-      <span style="color:#fb923c;font-weight:700">62 家涨停</span>（面积最广，但业绩未兑现）<br>
-      催化：<span style="color:#fb923c">广东《算力发展"十五五"规划》国产芯片优先<br>＋ DeepSeek API 调价</span><br>
-      龙头 常山北明 <span style="color:#fb923c;font-weight:700">2 板一字 / 封单 4.25 亿 / 换手 1.5%</span><br>
-      <span style="color:#fb923c;font-weight:700">疑似立木 5/6 · 游资龙 · 分歧</span>
+      <span style="color:#fb923c;font-weight:700">4 家涨停</span>（万科A / 华远控股 / 新大正 / 皇台酒业）<br>
+      催化：<span style="color:#fb923c">11 月百强房企销售降幅收窄（11-30）<br>＋ 摩根大通上调茅台评级至超配</span><br>
+      <span style="color:#fb923c;font-weight:700">高低切承接端 · 存量市轮动非趋势主线</span>
     </div>
     <div class="pills">
-      <span class="pill y">常山北明·2板一字</span><span class="pill y">证通电子·3板</span>
-      <span class="pill">软通动力</span><span class="pill">润和软件</span>
-      <span class="pill">东易日盛</span><span class="pill">海光信息</span>
+      <span class="pill y">万科A·11:04封</span><span class="pill">华远控股</span>
+      <span class="pill">新大正</span><span class="pill">皇台酒业</span>
     </div>
   </div>
 
   <div class="sec sec-gry">
-    <div class="sh"><span class="si">⚪</span><span class="st">次线 · 人形机器人 / 机械</span></div>
+    <div class="sh"><span class="si">⚪</span><span class="st">次线 · 合成生物 / MLCC</span></div>
     <div class="sb">
-      <span style="color:#94a3b8;font-weight:700">51 家涨停</span>，但封单普遍 &lt; 1 亿、无真正龙头<br>
-      催化仅 1 条口头预测（王兴兴：5-10 年产量超汽车）→ <span style="color:#94a3b8">C 级，不可交易</span><br>
-      <span style="color:#f87171;font-weight:700">命中"补涨龙"陷阱 → 定性降级为脉冲待验证</span>
+      合成生物：蔚蓝生物(3板) / 宁科生物(2板) / 通化金马(3板)，封单均 &lt; 0.5 亿<br>
+      MLCC：双星新材 / 超声电子 —— 稀土下游联动（氧化钇/镝为配方粉必需成分）<br>
+      <span style="color:#94a3b8;font-weight:700">均为低位轮动 / 联动支线，非主攻方向</span>
     </div>
     <div class="pills">
-      <span class="pill">三花智控</span><span class="pill">拓普集团</span>
-      <span class="pill">绿的谐波</span><span class="pill">鸣志电器</span>
+      <span class="pill">蔚蓝生物</span><span class="pill">宁科生物</span>
+      <span class="pill">双星新材</span><span class="pill">超声电子</span>
     </div>
   </div>
 
@@ -224,69 +186,58 @@ body{
   <div class="sec" style="border-color:rgba(251,191,36,.18);background:rgba(251,191,36,.04)">
     <div class="sh"><span class="si">🏛</span><span class="st">城门立木定性</span></div>
     <div class="sb">
-      <span style="color:#fbbf24;font-weight:700">真立木</span>：半导体 / CPO / PCB —— 6/6 全满足，机构龙，资金基因优良<br>
-      <span style="color:#fb923c;font-weight:700">疑似立木 5/6</span>：华为昇腾 —— 面积最广但业绩未兑现，游资龙<br>
-      <span style="color:#f87171;font-weight:700">伪立木</span>：克来机电 6 板（全场唯一高度标）—— 封单仅 <b>0.47 亿</b>、换手 <b>23.8%</b>，高分歧标，<b>不是主线龙头</b><br>
-      <span style="color:#94a3b8;font-weight:700">降级</span>：人形机器人 —— 命中"补涨龙"陷阱，无龙头、无真催化
+      <span style="color:#fb923c;font-weight:700">疑似立木 6/6</span>：稀土/永磁 —— 政策+海外研报双催化，机构龙（北方稀土），但<span style="color:#f87171">全为首板、午后突袭</span>，持续性未经次日验证<br>
+      <span style="color:#f87171;font-weight:700">伪立木</span>：MLCC —— 稀土下游联动，无独立催化<br>
+      <span style="color:#94a3b8;font-weight:700">退潮验证</span>：克来机电（11-27 标记的伪立木情绪高标残余）今日跌停，兑现退潮预判
     </div>
   </div>
 
   <div class="sec" style="border-color:rgba(239,68,68,.12);background:rgba(239,68,68,.02)">
     <div class="sh"><span class="si">⚠️</span><span class="st">核心矛盾</span></div>
     <div class="sb">
-      国常会罕见在<span style="color:#f59e0b;font-weight:700">交易日上午召开、午盘前发布</span>，午后 3 分钟内龙头集体封板<br>
-      ＋ 极度超跌后的空头回补，一天引爆 439 家涨停<br>
-      <span style="color:#fbbf24;font-weight:700">是"政策底直接反转"的开始，还是"政策底后仍需底部震荡整固"的第一次脉冲顶？</span><br>
-      判据只有两条：<b>① 2 万亿成交能否连续维持 ② 一年新高家数（今日仅 10 家）能否扩散</b>
+      11-27/11-30 政策脉冲驱动的"夏"未能持续（<span style="color:#f59e0b;font-weight:700">缩量 18.3%、涨停腰斩至 72</span>），市场进入退潮<br>
+      <span style="color:#fbbf24;font-weight:700">今日稀土午后突袭，是"高低切+政策新方向"的脉冲起点，还是退潮期的又一个一日游轮动？</span><br>
+      判据只有两条：<b>① 稀土资源端次日能否高开承接 ② 成交额能否守住 1.8 万亿</b>
     </div>
   </div>
 
   <div class="sec sec-blu">
-    <div class="sh"><span class="si">📌</span><span class="st">次日（周一）观察</span></div>
-    <div class="obs"><div class="no">1</div><div class="ot">北方华创守 <span style="color:#60a5fa;font-weight:700">527.38 元</span>并续涨；中科飞测等 20cm 高标不再打开</div></div>
-    <div class="obs"><div class="no">2</div><div class="ot">中际旭创站稳 <span style="color:#60a5fa;font-weight:700">500 元</span>；新易盛尾盘板后须<b>高开</b>，低开即一日游</div></div>
-    <div class="obs"><div class="no">3</div><div class="ot">常山北明一字能否续至 <span style="color:#60a5fa;font-weight:700">3 板</span>；证通电子有无大单砸盘</div></div>
-    <div class="obs"><div class="no">4</div><div class="ot">克来机电能否封 <span style="color:#fca5a5;font-weight:700">7 板</span>——全场唯一高度标，炸板则整体转弱</div></div>
-    <div class="obs"><div class="no">5</div><div class="ot">若今晚费半跌超 2% → 周一算力/CPO <span style="color:#fca5a5;font-weight:700">降仓</span></div></div>
+    <div class="sh"><span class="si">📌</span><span class="st">次日（周三）观察</span></div>
+    <div class="obs"><div class="no">1</div><div class="ot">北方稀土能否高开并守住 <span style="color:#60a5fa;font-weight:700">35.83 元</span>涨停价，低开即证伪</div></div>
+    <div class="obs"><div class="no">2</div><div class="ot">中国稀土 / 盛和资源是否现 <span style="color:#60a5fa;font-weight:700">2 板晋级</span>（首板换手确认）</div></div>
+    <div class="obs"><div class="no">3</div><div class="ot">成交额能否守住 <span style="color:#60a5fa;font-weight:700">1.8 万亿</span>（退潮不转冰点的关键）</div></div>
+    <div class="obs"><div class="no">4</div><div class="ot">若今晚费半跌超 2% → 明日科技链<span style="color:#fca5a5;font-weight:700">继续承压</span></div></div>
   </div>
 
   <div class="sec sec-pur">
     <div class="sh"><span class="si">💱</span><span class="st">杠杆ETF份额（趋势中后期信号）</span></div>
     <div class="etf-grid">
-      <div class="etf-cell"><div class="ec-t">SOXL</div><div class="ec-s">412.20M</div><div class="ec-d c-r">+148.9%</div></div>
-      <div class="etf-cell"><div class="ec-t">RAM</div><div class="ec-s">50.16M</div><div class="ec-d c-g">−11.1%</div></div>
-      <div class="etf-cell"><div class="ec-t">MUU</div><div class="ec-s">113.83M</div><div class="ec-d c-g">−12.9%</div></div>
-      <div class="etf-cell"><div class="ec-t">07709</div><div class="ec-s">1,352.00M</div><div class="ec-d c-r">+37.5%</div></div>
+      <div class="etf-cell"><div class="ec-t">SOXL</div><div class="ec-s">422.60M</div><div class="ec-d c-r">+2.52%</div></div>
+      <div class="etf-cell"><div class="ec-t">RAM</div><div class="ec-s">50.16M</div><div class="ec-d c-y">持平</div></div>
+      <div class="etf-cell"><div class="ec-t">MUU</div><div class="ec-s">113.00M</div><div class="ec-d c-g">−0.73%</div></div>
+      <div class="etf-cell"><div class="ec-t">07709</div><div class="ec-s">1,353.50M</div><div class="ec-d c-r">+0.11%</div></div>
+      <div class="etf-cell"><div class="ec-t">SKUU</div><div class="ec-s">7.56M</div><div class="ec-d c-r">+3.28%</div></div>
     </div>
     <div class="sb" style="margin-top:8px">
-      四标的<span style="color:#c084fc;font-weight:700">均无背离</span>——价格距高点回撤 66%~70%，不具"价格创新高"前提<br>
-      SOXL / 07709 份额大增 = 暴跌后一级市场大额创设（抄底资金涌入）；RAM / MUU 小幅赎回<br>
-      已核查无拆分污染（MUU 的 20:1 拆分在 7-15，早于基准）｜SKUU 未采集｜数据截至 11-27（07709 为 11-26）
-    </div>
-  </div>
-
-  <div class="sec sec-pur">
-    <div class="sh"><span class="si">📈</span><span class="st">ETF 申赎（23 只宽基）</span></div>
-    <div class="sb">
-      合计 <span style="color:#c084fc;font-weight:700">+121.8 亿</span>，增量资金压倒性流向高弹性成长宽基<br>
-      创业板 <b>+52.8 亿</b>｜中证1000 <b>+38.3 亿</b>（两者占 75%）｜沪深300 +28.1 亿<br>
-      中证500 +1.8 亿｜上证50 +0.7 亿｜其他 +1.1 亿｜<span style="color:#86efac">中证2000 −0.8 亿</span>
+      五标的<span style="color:#c084fc;font-weight:700">均无背离</span>——价格距高点回撤 71%~92%，不具"价格创新高"前提<br>
+      11-30 美股半导体/存储大涨，SOXL / SKUU 份额净创设（企稳回补），MUU 小幅赎回<br>
+      数据截至 11-30（免费门户滞后 1 个交易日属正常）
     </div>
   </div>
 
   <div class="sec sec-blu">
     <div class="sh"><span class="si">🌏</span><span class="st">外盘归因（T-1 已定价）</span></div>
     <div class="sb">
-      隔夜取 <b>11-25 收盘</b>（11-26 感恩节休市）：纳指 <span style="color:#86efac">−0.62%</span>、费半 <span style="color:#86efac">−0.65%</span>，均小幅下跌<br>
-      A 股科技却暴涨 → <span style="color:#60a5fa;font-weight:700">纯内因（政策）驱动，与外盘无关</span><br>
-      <span style="color:#94a3b8;font-size:11.5px">注：11-27 黑五收盘（+2.31%/+4.69%）发生在本轮 A 股收盘之后，属未来数据，不可用</span>
+      隔夜美股 <b>11-30 收盘</b>：纳指 <span style="color:#fca5a5">+1.45%</span>、费半 <span style="color:#fca5a5">+2.74%</span>，半导体/存储大涨<br>
+      但 A 股科技却退潮（创业板 −2.88%）→ <span style="color:#60a5fa;font-weight:700">外围利多未能传导，A 股进入自身缩量消化</span><br>
+      <span style="color:#94a3b8;font-size:11.5px">注：影响明日的是今晚 21:30 美股（未开盘），前瞻只在"次日观察"写条件式</span>
     </div>
   </div>
 
   <div class="spark">
     <div class="sp-t">涨跌比 · 近 20 交易日（对数刻度）</div>
     <svg width="100%" height="80" viewBox="0 0 360 80" preserveAspectRatio="none">
-      <polyline points="0,37.0 18.9,65.2 37.9,36.4 56.8,31.9 75.8,72.1 94.7,64.4 113.7,44.4 132.6,53.6 151.6,71.6 170.5,72.1 189.5,70.4 208.4,69.5 227.4,69.5 246.3,72.6 265.3,73.8 284.2,36.5 303.2,66.2 322.1,72.8 341.1,67.2 360.0,7.0" fill="none" stroke="#ef4444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polyline points="0,42.0 18.9,37.0 37.9,67.0 56.8,58.0 75.8,25.0 94.7,45.0 113.7,68.0 132.6,69.0 151.6,63.0 170.5,61.0 189.5,61.0 208.4,71.0 227.4,74.0 246.3,42.0 265.3,62.0 284.2,71.0 303.2,68.0 322.1,69.0 341.1,7.0 360.0,66.0" fill="none" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <line x1="0" y1="75" x2="360" y2="75" stroke="#333" stroke-width="1"/>
       <text x="0" y="10" font-size="9" fill="#6677aa">29.7</text>
       <text x="0" y="75" font-size="9" fill="#6677aa">0</text>
