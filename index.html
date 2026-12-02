@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>12.01 复盘</title>
+<title>12.2 复盘</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{
@@ -12,79 +12,44 @@ body{
   display:flex;justify-content:center;
 }
 .page{width:100%;max-width:414px;padding:12px 10px 16px;display:flex;flex-direction:column;gap:8px}
-
 .top-row{display:flex;align-items:center;justify-content:space-between;padding:0 4px}
 .top-row .brand{font-size:11px;color:#556;letter-spacing:2px}
 .top-row .date-tag{font-size:11px;color:#889;background:rgba(255,255,255,.06);padding:2px 10px;border-radius:10px}
-
-.hero{
-  background:linear-gradient(160deg,#12211a 0%,#1a2418 55%,#1a1a2a 100%);
-  border-radius:14px;padding:18px 14px 14px;
-  border:1px solid rgba(34,197,94,.28);text-align:center;
-}
-.hero .env{
-  font-size:44px;font-weight:900;letter-spacing:6px;
-  background:linear-gradient(180deg,#86efac,#22c55e 60%,#15803d);
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-}
-.hero .desc{font-size:12px;color:#90c090;margin-top:2px}
-.hero .ratio{font-size:13px;color:#a0d0a0;margin-top:4px}
-.hero .tag{display:inline-block;margin-top:7px;font-size:10.5px;font-weight:800;color:#fbbf24;
-  background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.25);padding:2px 9px;border-radius:8px}
-
+.hero{background:linear-gradient(160deg,#14143a 0%,#0d162e 100%);border-radius:14px;padding:18px 14px 14px;border:1px solid rgba(80,120,255,.12);text-align:center}
+.hero .env{font-size:40px;font-weight:900;letter-spacing:3px;background:linear-gradient(180deg,#ff9f6b,#eb6834);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .desc{font-size:12px;color:#6b84b8;margin-top:2px}
+.hero .ratio{font-size:13px;color:#8899bb;margin-top:4px}
 .idx-row{display:flex;gap:6px}
-.idx{flex:1;background:rgba(255,255,255,.035);border-radius:10px;padding:10px 4px;text-align:center}
-.idx .n{font-size:10.5px;color:#7788aa;margin-bottom:2px}
-.idx .v{font-size:16px;font-weight:900;color:#e0e6f0;font-variant-numeric:tabular-nums}
-.idx .c{font-size:10.5px;color:#8b9cc0;margin-top:1px}
-.c-g{color:#22c55e}.c-r{color:#ef4444}.c-y{color:#f59e0b}.c-p{color:#c084fc}
-
+.idx{flex:1;background:rgba(255,255,255,.035);border-radius:10px;padding:10px 6px;text-align:center}
+.idx .n{font-size:11px;color:#7788aa;margin-bottom:2px}
+.idx .v{font-size:18px;font-weight:800;color:#e0e6f0}
+.idx .c{font-size:12px;font-weight:700;color:#22c55e}
 .grid6{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}
-.cell{background:rgba(255,255,255,.035);border-radius:10px;padding:9px 5px;text-align:center}
-.cell .bv{font-size:19px;font-weight:900;color:#e0e6f0;font-variant-numeric:tabular-nums}
+.cell{background:rgba(255,255,255,.035);border-radius:10px;padding:9px 6px;text-align:center}
+.cell .bv{font-size:20px;font-weight:900;color:#e0e6f0}
 .cell .bl{font-size:10px;color:#6677aa;margin-top:1px}
 .cell .be{font-size:10px;font-weight:700;margin-top:1px}
-
+.c-g{color:#22c55e}.c-r{color:#ef4444}.c-y{color:#f59e0b}
 .margin-strip{display:flex;gap:6px}
-.mg{flex:1;background:rgba(255,255,255,.03);border-radius:10px;padding:8px 8px;text-align:center;border:1px solid rgba(255,255,255,.04)}
-.mg .mv{font-size:15px;font-weight:900;color:#f59e0b;font-variant-numeric:tabular-nums}
+.mg{flex:1;background:rgba(255,255,255,.03);border-radius:10px;padding:8px 10px;text-align:center;border:1px solid rgba(255,255,255,.04)}
+.mg .mv{font-size:17px;font-weight:900;color:#f59e0b}
 .mg .ml{font-size:10px;color:#6677aa;margin-top:1px}
-
 .sec{background:rgba(255,255,255,.025);border-radius:12px;padding:12px;border:1px solid rgba(255,255,255,.05)}
 .sec .sh{display:flex;align-items:center;gap:6px;margin-bottom:6px}
 .sec .sh .si{font-size:16px}
 .sec .sh .st{font-size:14px;font-weight:800;color:#e0e6f0}
 .sec .sb{font-size:12.5px;color:#b0bed8;line-height:1.75}
-.sec-red{border-color:rgba(239,68,68,.18);background:rgba(239,68,68,.045)}
+.sec-red{border-color:rgba(239,68,68,.15);background:rgba(239,68,68,.04)}
 .sec-red .st{color:#f87171}
-.sec-yel{border-color:rgba(249,115,22,.14)}
+.sec-yel{border-color:rgba(249,115,22,.12)}
 .sec-yel .st{color:#fb923c}
-.sec-blu{border-color:rgba(59,130,246,.14)}
-.sec-blu .st{color:#60a5fa}
-.sec-pur{border-color:rgba(168,85,247,.18);background:rgba(168,85,247,.05)}
-.sec-pur .st{color:#c084fc}
-.sec-gry{border-color:rgba(148,163,184,.14)}
-.sec-gry .st{color:#94a3b8}
-
+.sec-blu{border-color:rgba(59,130,246,.12)}
 .pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .pill{font-size:11px;padding:2px 7px;border-radius:5px;background:rgba(255,255,255,.07);color:#c8d4e6;font-weight:600}
-.pill.r{background:rgba(239,68,68,.16);color:#fca5a5}
-.pill.y{background:rgba(249,115,22,.14);color:#fdba74}
-.pill.g{background:rgba(34,197,94,.16);color:#86efac}
-
+.pill.r{background:rgba(239,68,68,.15);color:#fca5a5}
 .obs{display:flex;gap:6px;margin-top:6px;align-items:flex-start}
 .obs .no{width:18px;height:18px;border-radius:50%;background:rgba(59,130,246,.15);color:#60a5fa;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
 .obs .ot{font-size:12.5px;color:#b0bed8;line-height:1.7}
-
-.etf-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
-.etf-cell{background:rgba(168,85,247,.08);border:1px solid rgba(168,85,247,.18);border-radius:9px;padding:8px 9px}
-.etf-cell .ec-t{font-size:12px;font-weight:800;color:#c084fc}
-.etf-cell .ec-s{font-size:13px;font-weight:900;color:#e0e6f0;margin-top:1px;font-variant-numeric:tabular-nums}
-.etf-cell .ec-d{font-size:11px;font-weight:700;margin-top:1px}
-
-.spark{background:rgba(255,255,255,.03);border-radius:10px;padding:8px 10px;margin-top:6px}
-.spark .sp-t{font-size:11px;color:#6677aa;margin-bottom:4px}
-
 .ft{text-align:center;font-size:9px;color:#333355;letter-spacing:1px}
 .screen-break{margin:0;height:0;border:none}
 </style>
@@ -92,156 +57,86 @@ body{
 <body>
 <div class="page">
 
-  <!-- ═══ 第一屏 ═══ -->
   <div class="top-row">
     <span class="brand">A 股 复 盘</span>
-    <span class="date-tag">2026.12.01 周二</span>
+    <span class="date-tag">2026.12.02 周三</span>
   </div>
 
   <div class="hero">
-    <div class="env">退 潮</div>
-    <div class="desc">涨跌比 0.39 · 涨 1533 跌 3904</div>
-    <div class="ratio">成交 1.92 万亿 缩量 18.3%</div>
-    <div class="tag">政策脉冲"夏"未能持续 · 涨停腰斩至 72</div>
+    <div class="env">分 化 偏 涨</div>
+    <div class="desc">涨跌比 2.38 · 涨 3803 跌 1598</div>
+    <div class="ratio">缩量普涨 · 科技单极 · 存量抱团</div>
   </div>
 
   <div class="idx-row">
-    <div class="idx"><div class="n">上证</div><div class="v c-g">−0.58%</div><div class="c">3653.22</div></div>
-    <div class="idx"><div class="n">深成</div><div class="v c-g">−1.37%</div><div class="c">11001.46</div></div>
-    <div class="idx"><div class="n">创业板</div><div class="v c-g">−2.88%</div><div class="c">2469.09</div></div>
+    <div class="idx"><div class="n">上证</div><div class="v">3668</div><div class="c c-r">+0.40%</div></div>
+    <div class="idx"><div class="n">深证</div><div class="v">11062</div><div class="c c-r">+0.55%</div></div>
+    <div class="idx"><div class="n">创业板</div><div class="v">2484</div><div class="c c-r">+0.62%</div></div>
   </div>
 
   <div class="grid6">
-    <div class="cell"><div class="bv c-g">0.39</div><div class="bl">涨跌比</div><div class="be c-g">退潮</div></div>
-    <div class="cell"><div class="bv c-r">72</div><div class="bl">涨停</div><div class="be c-g">跌停 18</div></div>
-    <div class="cell"><div class="bv">1.92</div><div class="bl">万亿</div><div class="be c-g">缩量 18.3%</div></div>
-    <div class="cell"><div class="bv c-y">36.9%</div><div class="bl">炸板率</div><div class="be c-y">偏高</div></div>
-    <div class="cell"><div class="bv c-g">10.3%</div><div class="bl">总晋级率</div><div class="be c-g">15/146</div></div>
-    <div class="cell"><div class="bv c-y">19</div><div class="bl">一年新高</div><div class="be c-g">仅 0.34%</div></div>
+    <div class="cell"><div class="bv c-r">2.38</div><div class="bl">涨跌比</div></div>
+    <div class="cell"><div class="bv">89</div><div class="bl">涨停</div><div class="be c-g">跌停 1</div></div>
+    <div class="cell"><div class="bv">1.84</div><div class="bl">万亿</div><div class="be c-g">缩量 4.3%</div></div>
+    <div class="cell"><div class="bv">25%</div><div class="bl">炸板率</div></div>
+    <div class="cell"><div class="bv">18.5%</div><div class="bl">晋级率</div><div class="be">低位极差</div></div>
+    <div class="cell"><div class="bv c-y">P4</div><div class="bl">波动档位</div><div class="be">极端</div></div>
   </div>
 
   <div class="margin-strip">
-    <div class="mg"><div class="mv">21720.64 亿</div><div class="ml">融资余额 · 截至 11-30</div></div>
-    <div class="mg"><div class="mv">262.3%</div><div class="ml">担保比例 · 安全</div></div>
-    <div class="mg"><div class="mv">+578.3 亿</div><div class="ml">净买入 · 显著加杠杆</div></div>
+    <div class="mg"><div class="mv">2.19 万亿</div><div class="ml">融资余额 · 净买入 ↑</div></div>
+    <div class="mg"><div class="mv">+153.7 亿</div><div class="ml">12-01 净买入（前日 +578）</div></div>
+    <div class="mg"><div class="mv">257.8%</div><div class="ml">担保比例 · 回落</div></div>
   </div>
 
-  <div class="sec sec-gry">
-    <div class="sh"><span class="si">🔍</span><span class="st">最反常的一组数</span></div>
-    <div class="sb">
-      涨停从 11-30 的 <span style="color:#fca5a5;font-weight:700">235 家骤降至 72 家</span>（环比 −69%），跌停 18 家为近期高位<br>
-      但稀土午后 <span style="color:#fbbf24;font-weight:700">14 分钟突袭封板</span>（13:54-14:08），与创业板指 −2.55% 形成强背离<br>
-      → <span style="color:#86efac;font-weight:700">高位科技退潮 + 高低切</span>，稀土是政策+海外研报共振的逆势脉冲
-    </div>
+  <div class="sec">
+    <div class="sh"><span class="si">📉</span><span class="st">跌停结构</span></div>
+    <div class="sb">跌停仅 1 家（东财池 0 家）<br>无板块性风险，<span style="color:#60a5fa;font-weight:700">风险不在跌停端</span><br>而在高位连板股的次日承接</div>
   </div>
 
-  <!-- ═══ 第二屏 ═══ -->
   <div class="screen-break"></div>
 
   <div class="sec sec-red">
-    <div class="sh"><span class="si">🔴</span><span class="st">主线 · 稀土 / 永磁 / 小金属</span></div>
+    <div class="sh"><span class="si">🔴</span><span class="st">主线 · 华为算力</span></div>
     <div class="sb">
-      <span style="color:#fca5a5;font-weight:700">7 家涨停集群</span>（资源端 4 + 磁材端 3）<br>
-      催化：<span style="color:#fca5a5">工信部稀土细则（S 级，12-01）<br>＋ 高盛上调缺口 2400→6900 吨（11-29）</span><br>
-      龙头 北方稀土 封单 <span style="color:#fca5a5;font-weight:700">3.76 亿 / 换手仅 3.1%</span>（资源端锁仓）<br>
-      <span style="color:#fca5a5;font-weight:700">疑似立木 6/6 · 机构龙 · 全首板待验证</span>
+      约 29 家涨停，占全场 34%<br>
+      催化：<span style="color:#fca5a5">12-01 晚 DeepSeek 开源昇腾 DeepInfer</span><br>
+      ＋ 11-30 昇腾 950 集群全球商用<br>
+      <span style="color:#fca5a5;font-weight:700">定性：真立木 · 一字锁仓型 · 健康度中</span>
     </div>
     <div class="pills">
-      <span class="pill r">北方稀土·13:58封</span><span class="pill r">中国稀土·13:54直线板</span>
-      <span class="pill">盛和资源</span><span class="pill">中稀有色</span>
-      <span class="pill r">中科磁业·20cm</span><span class="pill r">九菱科技·30cm</span>
-      <span class="pill">宁波韵升</span>
+      <span class="pill r">常山北明·5板 封12.7亿</span><span class="pill r">证通电子·6板</span>
+      <span class="pill r">拓维信息·5板</span><span class="pill r">神州数码</span>
+      <span class="pill">华胜天成</span><span class="pill">创意信息</span>
+      <span class="pill">先进数通</span><span class="pill">智明达</span>
     </div>
   </div>
 
   <div class="sec sec-yel">
-    <div class="sh"><span class="si">🟡</span><span class="st">次线 · 房地产 / 白酒（高低切）</span></div>
+    <div class="sh"><span class="si">🟡</span><span class="st">次线 & 散点</span></div>
     <div class="sb">
-      <span style="color:#fb923c;font-weight:700">4 家涨停</span>（万科A / 华远控股 / 新大正 / 皇台酒业）<br>
-      催化：<span style="color:#fb923c">11 月百强房企销售降幅收窄（11-30）<br>＋ 摩根大通上调茅台评级至超配</span><br>
-      <span style="color:#fb923c;font-weight:700">高低切承接端 · 存量市轮动非趋势主线</span>
-    </div>
-    <div class="pills">
-      <span class="pill y">万科A·11:04封</span><span class="pill">华远控股</span>
-      <span class="pill">新大正</span><span class="pill">皇台酒业</span>
-    </div>
-  </div>
-
-  <div class="sec sec-gry">
-    <div class="sh"><span class="si">⚪</span><span class="st">次线 · 合成生物 / MLCC</span></div>
-    <div class="sb">
-      合成生物：蔚蓝生物(3板) / 宁科生物(2板) / 通化金马(3板)，封单均 &lt; 0.5 亿<br>
-      MLCC：双星新材 / 超声电子 —— 稀土下游联动（氧化钇/镝为配方粉必需成分）<br>
-      <span style="color:#94a3b8;font-weight:700">均为低位轮动 / 联动支线，非主攻方向</span>
-    </div>
-    <div class="pills">
-      <span class="pill">蔚蓝生物</span><span class="pill">宁科生物</span>
-      <span class="pill">双星新材</span><span class="pill">超声电子</span>
-    </div>
-  </div>
-
-  <!-- ═══ 第三屏 ═══ -->
-  <div class="screen-break"></div>
-
-  <div class="sec" style="border-color:rgba(251,191,36,.18);background:rgba(251,191,36,.04)">
-    <div class="sh"><span class="si">🏛</span><span class="st">城门立木定性</span></div>
-    <div class="sb">
-      <span style="color:#fb923c;font-weight:700">疑似立木 6/6</span>：稀土/永磁 —— 政策+海外研报双催化，机构龙（北方稀土），但<span style="color:#f87171">全为首板、午后突袭</span>，持续性未经次日验证<br>
-      <span style="color:#f87171;font-weight:700">伪立木</span>：MLCC —— 稀土下游联动，无独立催化<br>
-      <span style="color:#94a3b8;font-weight:700">退潮验证</span>：克来机电（11-27 标记的伪立木情绪高标残余）今日跌停，兑现退潮预判
+      <span style="color:#fb923c;font-weight:700">算力芯片/PCB</span> 燧原 20cm · 兴森科技 · 南亚新材<br>
+      网络安全 山石网科 20cm，但绿盟 +16.8% 未封<br>
+      消费抱团 黑芝麻 3板 · 香飘飘 2板<br>
+      稀土一日游：北方稀土 <span style="color:#22c55e">-0.31%</span> 未守住涨停价
     </div>
   </div>
 
   <div class="sec" style="border-color:rgba(239,68,68,.12);background:rgba(239,68,68,.02)">
     <div class="sh"><span class="si">⚠️</span><span class="st">核心矛盾</span></div>
     <div class="sb">
-      11-27/11-30 政策脉冲驱动的"夏"未能持续（<span style="color:#f59e0b;font-weight:700">缩量 18.3%、涨停腰斩至 72</span>），市场进入退潮<br>
-      <span style="color:#fbbf24;font-weight:700">今日稀土午后突袭，是"高低切+政策新方向"的脉冲起点，还是退潮期的又一个一日游轮动？</span><br>
-      判据只有两条：<b>① 稀土资源端次日能否高开承接 ② 成交额能否守住 1.8 万亿</b>
+      龙头一字锁仓（换手仅 1.9%）、封单 12.7 亿<br>
+      但成交连续两日缩、晋级 1进2 仅 13.6%<br>
+      <span style="color:#fca5a5;font-weight:700">龙头若继续一字，73 家首板无承接加速分化；<br>若开板换手，反而是分歧转一致的检验窗口</span>
     </div>
   </div>
 
   <div class="sec sec-blu">
-    <div class="sh"><span class="si">📌</span><span class="st">次日（周三）观察</span></div>
-    <div class="obs"><div class="no">1</div><div class="ot">北方稀土能否高开并守住 <span style="color:#60a5fa;font-weight:700">35.83 元</span>涨停价，低开即证伪</div></div>
-    <div class="obs"><div class="no">2</div><div class="ot">中国稀土 / 盛和资源是否现 <span style="color:#60a5fa;font-weight:700">2 板晋级</span>（首板换手确认）</div></div>
-    <div class="obs"><div class="no">3</div><div class="ot">成交额能否守住 <span style="color:#60a5fa;font-weight:700">1.8 万亿</span>（退潮不转冰点的关键）</div></div>
-    <div class="obs"><div class="no">4</div><div class="ot">若今晚费半跌超 2% → 明日科技链<span style="color:#fca5a5;font-weight:700">继续承压</span></div></div>
-  </div>
-
-  <div class="sec sec-pur">
-    <div class="sh"><span class="si">💱</span><span class="st">杠杆ETF份额（趋势中后期信号）</span></div>
-    <div class="etf-grid">
-      <div class="etf-cell"><div class="ec-t">SOXL</div><div class="ec-s">422.60M</div><div class="ec-d c-r">+2.52%</div></div>
-      <div class="etf-cell"><div class="ec-t">RAM</div><div class="ec-s">50.16M</div><div class="ec-d c-y">持平</div></div>
-      <div class="etf-cell"><div class="ec-t">MUU</div><div class="ec-s">113.00M</div><div class="ec-d c-g">−0.73%</div></div>
-      <div class="etf-cell"><div class="ec-t">07709</div><div class="ec-s">1,353.50M</div><div class="ec-d c-r">+0.11%</div></div>
-      <div class="etf-cell"><div class="ec-t">SKUU</div><div class="ec-s">7.56M</div><div class="ec-d c-r">+3.28%</div></div>
-    </div>
-    <div class="sb" style="margin-top:8px">
-      五标的<span style="color:#c084fc;font-weight:700">均无背离</span>——价格距高点回撤 71%~92%，不具"价格创新高"前提<br>
-      11-30 美股半导体/存储大涨，SOXL / SKUU 份额净创设（企稳回补），MUU 小幅赎回<br>
-      数据截至 11-30（免费门户滞后 1 个交易日属正常）
-    </div>
-  </div>
-
-  <div class="sec sec-blu">
-    <div class="sh"><span class="si">🌏</span><span class="st">外盘归因（T-1 已定价）</span></div>
-    <div class="sb">
-      隔夜美股 <b>11-30 收盘</b>：纳指 <span style="color:#fca5a5">+1.45%</span>、费半 <span style="color:#fca5a5">+2.74%</span>，半导体/存储大涨<br>
-      但 A 股科技却退潮（创业板 −2.88%）→ <span style="color:#60a5fa;font-weight:700">外围利多未能传导，A 股进入自身缩量消化</span><br>
-      <span style="color:#94a3b8;font-size:11.5px">注：影响明日的是今晚 21:30 美股（未开盘），前瞻只在"次日观察"写条件式</span>
-    </div>
-  </div>
-
-  <div class="spark">
-    <div class="sp-t">涨跌比 · 近 20 交易日（对数刻度）</div>
-    <svg width="100%" height="80" viewBox="0 0 360 80" preserveAspectRatio="none">
-      <polyline points="0,42.0 18.9,37.0 37.9,67.0 56.8,58.0 75.8,25.0 94.7,45.0 113.7,68.0 132.6,69.0 151.6,63.0 170.5,61.0 189.5,61.0 208.4,71.0 227.4,74.0 246.3,42.0 265.3,62.0 284.2,71.0 303.2,68.0 322.1,69.0 341.1,7.0 360.0,66.0" fill="none" stroke="#22c55e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      <line x1="0" y1="75" x2="360" y2="75" stroke="#333" stroke-width="1"/>
-      <text x="0" y="10" font-size="9" fill="#6677aa">29.7</text>
-      <text x="0" y="75" font-size="9" fill="#6677aa">0</text>
-    </svg>
+    <div class="sh"><span class="si">📌</span><span class="st">明日观察</span></div>
+    <div class="obs"><div class="no">1</div><div class="ot">常山北明能否 6 板；开板后能否回封且封单 <span style="color:#fca5a5;font-weight:700">&gt;5 亿</span>？不回封即立木松动</div></div>
+    <div class="obs"><div class="no">2</div><div class="ot">证通电子 6 板后能否 7 板？最高标不倒则主线不散</div></div>
+    <div class="obs"><div class="no">3</div><div class="ot">拓维（换手 26.5%）/华胜天成（35.3%）是否收天量长阴？</div></div>
+    <div class="obs"><div class="no">4</div><div class="ot">成交能否重回 <span style="color:#60a5fa;font-weight:700">2 万亿</span>？跌破 1.7 万亿且涨停&lt;70 即退回退潮</div></div>
   </div>
 
   <div class="ft">记录用 · 不构成投资建议</div>
